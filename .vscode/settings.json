@@ -1,0 +1,5 @@
+{
+    "clangPath"     : "C:/msys64/mingw64/bin/clang.exe",
+    "inputFile"     : "main.c",
+    "outputFile"    : "echo.exe"
+}
